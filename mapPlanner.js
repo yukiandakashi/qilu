@@ -10,10 +10,10 @@
       winter: "图片/地图与小人/地图冬天.webp"
     },
     street: {
-      spring: "图片/地图与小人/新地图春天.png",
-      summer: "图片/地图与小人/新地图夏天.png",
-      autumn: "图片/地图与小人/新地图秋天.png",
-      winter: "图片/地图与小人/新地图冬天.png"
+      spring: "图片/地图与小人/新地图春天.webp",
+      summer: "图片/地图与小人/新地图夏天.webp",
+      autumn: "图片/地图与小人/新地图秋天.webp",
+      winter: "图片/地图与小人/新地图冬天.webp"
     }
   };
 
@@ -22,7 +22,7 @@
   const GIRL_SHEETS = {
     long: {
       spring: "图片/地图与小人/长发妹妹透明底.webp",
-      summer: "图片/地图与小人/长发妹妹夏季.png",
+      summer: "图片/地图与小人/长发妹妹夏季.webp",
       autumn: "图片/地图与小人/长发妹妹秋季.webp",
       winter: "图片/地图与小人/长发妹妹冬季.webp"
     },
@@ -34,7 +34,7 @@
     }
   };
 
-  const BROTHER_FULL = "图片/地图与小人/西装雪豹萌系角色立绘-5.png";
+  const BROTHER_FULL = "图片/地图与小人/西装雪豹萌系角色立绘-5.webp";
 
   // 两张地图均采用对齐的 6 点环形石板路
   const RING = [
@@ -73,12 +73,12 @@
   ];
 
   const STREET_BUILDINGS = [
-    { id: "shop_book",     map: "street", px: 18.5, py: 12.0, icon: "📚", name: "街角书店",     act: "逛书店",   work: "翻看新书中…",   img: "图片/场景/阳光下的围棋书店一隅-2.png" },
-    { id: "shop_pingpong", map: "street", px: 53.0, py: 8.5,  icon: "🏓", name: "乒乓球活动馆", act: "打乒乓球", work: "专精练体能…",   img: "图片/场景/阳光下的乒乓球训练馆.png" },
-    { id: "shop_arcade",   map: "street", px: 82.0, py: 16.0, icon: "🕹️", name: "街角电玩城",   act: "逛电玩城", work: "抓娃娃试试手气…", img: "图片/场景/新电玩城.png" },
-    { id: "shop_tea",      map: "street", px: 50.0, py: 51.0, icon: "🧋", name: "奶茶小食亭",   act: "买奶茶小食", work: "小憩补体力…", img: "图片/场景/阳光下的温馨奶茶咖啡馆.png" },
-    { id: "shop_cake",     map: "street", px: 17.5, py: 58.0, icon: "🍰", name: "甜品蛋糕店",   act: "买小蛋糕", work: "品尝甜点中…",   img: "图片/场景/温暖阳光下的甜点烘焙坊.png" },
-    { id: "shop_fish",     map: "street", px: 83.5, py: 57.0, icon: "🐟", name: "街角观赏鱼店", act: "看鱼静心", work: "喂鱼静心中…",   img: "图片/场景/观赏鱼店铺.jpeg" }
+    { id: "shop_book",     map: "street", px: 18.5, py: 12.0, icon: "📚", name: "街角书店",     act: "逛书店",   work: "翻看新书中…",   img: "图片/场景/阳光下的围棋书店一隅-2.webp" },
+    { id: "shop_pingpong", map: "street", px: 53.0, py: 8.5,  icon: "🏓", name: "乒乓球活动馆", act: "打乒乓球", work: "专精练体能…",   img: "图片/场景/阳光下的乒乓球训练馆.webp" },
+    { id: "shop_arcade",   map: "street", px: 82.0, py: 16.0, icon: "🕹️", name: "街角电玩城",   act: "逛电玩城", work: "抓娃娃试试手气…", img: "图片/场景/新电玩城.webp" },
+    { id: "shop_tea",      map: "street", px: 50.0, py: 51.0, icon: "🧋", name: "奶茶小食亭",   act: "买奶茶小食", work: "小憩补体力…", img: "图片/场景/阳光下的温馨奶茶咖啡馆.webp" },
+    { id: "shop_cake",     map: "street", px: 17.5, py: 58.0, icon: "🍰", name: "甜品蛋糕店",   act: "买小蛋糕", work: "品尝甜点中…",   img: "图片/场景/温暖阳光下的甜点烘焙坊.webp" },
+    { id: "shop_fish",     map: "street", px: 83.5, py: 57.0, icon: "🐟", name: "街角观赏鱼店", act: "看鱼静心", work: "喂鱼静心中…",   img: "图片/场景/观赏鱼店铺.webp" }
   ];
 
   const ALL_BUILDINGS = [...ACADEMY_BUILDINGS, ...STREET_BUILDINGS];
@@ -194,7 +194,7 @@
       const rarity = p.rarity || "ssr", isMiss = rarity === "miss";
       const rCls = isMiss ? " rarity-miss" : rarity === "sr" ? " rarity-sr" : rarity === "r" ? " rarity-r" : "";
       const badge = isMiss ? "🕹️ 电玩城 · 抓娃娃结果" : rarity === "ssr" ? "SSR · 欧皇隐藏款" : rarity === "sr" ? "SR · 稀有毛绒款" : "R · 可爱毛绒款";
-      const file = p.file || "CG与纪念/西装雪豹毛绒钥匙扣.png";
+      const file = p.file || "CG与纪念/西装雪豹毛绒钥匙扣.webp";
       const stageHtml = isMiss
         ? `<div class="plush-miss-icon">🧸<small>差点勾住！</small></div>`
         : `<div class="plush-stage"><div class="plush-rays"></div><div class="plush-glow"></div><i class="plush-star s1">✦</i><i class="plush-star s2">✧</i><i class="plush-star s3">✦</i><i class="plush-star s4">✦</i><i class="plush-star s5">✧</i><i class="plush-star s6">✦</i><img class="plush-img" src="${encodeURI("图片/" + file)}" alt="${esc(p.name || "毛绒挂件")}"></div>`;

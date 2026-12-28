@@ -599,7 +599,7 @@ body{padding-bottom:110px}
 .bubble.bubble-card p{margin:2px 0 0;font-size:12px;color:#5a6860;line-height:1.45}
 .title-screen{position:fixed;inset:0;z-index:10020;display:flex;align-items:center;padding:clamp(24px,5vw,64px);background:#2d2118;overflow:hidden;transition:opacity .45s ease,visibility .45s ease}
 .title-screen.hidden{opacity:0;visibility:hidden;pointer-events:none}
-.title-bg{position:absolute;inset:0;background:url('图片/CG与纪念/兄妹的童真画纸.png') center center/cover no-repeat;transform:scale(1.01)}
+.title-bg{position:absolute;inset:0;background:url('图片/CG与纪念/兄妹的童真画纸.webp') center center/cover no-repeat;transform:scale(1.01)}
 .title-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,22,15,.82) 0%,rgba(42,29,20,.64) 38%,rgba(42,29,20,.16) 66%,rgba(42,29,20,.05) 100%)}
 .title-content{position:relative;z-index:2;max-width:440px;color:#fbf5ea;display:flex;flex-direction:column;gap:14px}
 .title-seal{display:inline-flex;align-self:flex-start;padding:5px 14px;border-radius:999px;font-size:12px;letter-spacing:2px;background:rgba(248,236,214,.16);border:1px solid rgba(248,236,214,.38);color:#f6e6c8;backdrop-filter:blur(4px)}

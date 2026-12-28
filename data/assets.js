@@ -3,20 +3,20 @@
   var api=root.QiluRPG=root.QiluRPG||{};
   var files={
     scenes:{
-      academy:"场景/春日围棋学院入口-1.png",aquarium:"场景/观赏鱼店铺.jpeg",claw:"场景/Gemini_Generated_Image_po46mepo46mepo46.jpeg",
-      corridor:"场景/新棋院长廊.png",lounge:"场景/棋院暖阳休息室.png",review:"场景/温暖明亮的围棋复盘教室.png",
-      bakery:"场景/温暖阳光下的甜点烘焙坊.png",badminton:"场景/阳光下的校园羽毛球场.png",tableTennis:"场景/阳光下的乒乓球训练馆.png",
-      garden:"场景/阳光下的围棋学院庭院小径.png",living:"场景/阳光花园里的温馨客厅.png",cafe:"场景/阳光下的温馨奶茶咖啡馆.png",
-      foodStreet:"场景/黄昏美食街的温暖灯光.png",street:"场景/暖秋街角.png",bookstore:"场景/阳光下的围棋书店一隅-2.png",
-      dining:"场景/阳光下的棋院食堂餐厅-3.png",dorm:"场景/阳光下的围棋主题宿舍-5.png",arcade:"场景/新电玩城.png",
-      bench:"场景/暖阳樱花庭院长椅.png",badmintonBench:"场景/初夏羽球场的暖阳光影.png",oldLiving:"场景/午后暖阳下的围棋客厅-4.png",oldCafe:"场景/暖阳咖啡馆一隅-1.png",
-      kitchen:"场景/阳光里的温馨厨房.png",kitchenNight:"场景/夜幕下的温馨餐厨.png",noodles:"场景/暖灯下的双蛋面.png",newYearLiving:"场景/除夕夜的暖灯客厅.png",snowyCourtyard:"场景/初雪中的围棋学院庭院.png",
-      amusementPark:"场景/树荫下的盛夏游园大道.png",hauntedHouse:"场景/鬼屋.png",souvenirShop:"场景/夏日游乐园纪念品店.png",orangeOrchard:"场景/秋日蜜橘果园小径.png",autumnLake:"场景/初秋湖畔银杏晴光.png",hospital:"场景/病房.png"
+      academy:"场景/春日围棋学院入口-1.webp",aquarium:"场景/观赏鱼店铺.webp",claw:"场景/Gemini_Generated_Image_po46mepo46mepo46.webp",
+      corridor:"场景/新棋院长廊.webp",lounge:"场景/棋院暖阳休息室.webp",review:"场景/温暖明亮的围棋复盘教室.webp",
+      bakery:"场景/温暖阳光下的甜点烘焙坊.webp",badminton:"场景/阳光下的校园羽毛球场.webp",tableTennis:"场景/阳光下的乒乓球训练馆.webp",
+      garden:"场景/阳光下的围棋学院庭院小径.webp",living:"场景/阳光花园里的温馨客厅.webp",cafe:"场景/阳光下的温馨奶茶咖啡馆.webp",
+      foodStreet:"场景/黄昏美食街的温暖灯光.webp",street:"场景/暖秋街角.webp",bookstore:"场景/阳光下的围棋书店一隅-2.webp",
+      dining:"场景/阳光下的棋院食堂餐厅-3.webp",dorm:"场景/阳光下的围棋主题宿舍-5.webp",arcade:"场景/新电玩城.webp",
+      bench:"场景/暖阳樱花庭院长椅.webp",badmintonBench:"场景/初夏羽球场的暖阳光影.webp",oldLiving:"场景/午后暖阳下的围棋客厅-4.webp",oldCafe:"场景/暖阳咖啡馆一隅-1.webp",
+      kitchen:"场景/阳光里的温馨厨房.webp",kitchenNight:"场景/夜幕下的温馨餐厨.webp",noodles:"场景/暖灯下的双蛋面.webp",newYearLiving:"场景/除夕夜的暖灯客厅.webp",snowyCourtyard:"场景/初雪中的围棋学院庭院.webp",
+      amusementPark:"场景/树荫下的盛夏游园大道.webp",hauntedHouse:"场景/鬼屋.webp",souvenirShop:"场景/夏日游乐园纪念品店.webp",orangeOrchard:"场景/秋日蜜橘果园小径.webp",autumnLake:"场景/初秋湖畔银杏晴光.webp",hospital:"场景/病房.webp"
     },
     portraits:{
-      long:{normal:"立绘/红缎带长发少女 unerquicklich.png",happy:"立绘/长发妹妹开心.png",angry:"立绘/长发妹妹生气.png",sad:"立绘/长发妹难过.png",surprise:"立绘/长发妹妹惊讶.png",think:"立绘/红缎带长发少女 unerquicklich.png",sweat:"立绘/长发妹妹无奈.png"},
-      short:{happy:"立绘/欢笑的校园少女-4.png",angry:"立绘/披散刘海的傲娇少女-2.png",sad:"立绘/遮眼短发少女的忧郁肖像-3.png",normal:"立绘/短发妹妹立绘.png",surprise:"立绘/短发妹妹惊讶.png",think:"立绘/短发妹妹思考.png",sweat:"立绘/短发妹妹无奈.png"},
-      kejie:{normal:"立绘/雪豹眼镜男孩贴纸肖像.png",happy:"立绘/开心雪豹男孩头像.png",angry:"立绘/愤怒雪豹眼镜少年贴纸.png",surprise:"立绘/Gemini_Generated_Image_8dr4rr8dr4rr8dr4.png",sad:"立绘/Gemini_Generated_Image_ax80fxax80fxax80.png",smug:"立绘/雪豹得意 pose.png",tease:"立绘/雪豹得意.png",think:"立绘/雪豹思考.png",sweat:"立绘/心虚雪豹.png"}
+      long:{normal:"立绘/红缎带长发少女 unerquicklich.webp",happy:"立绘/长发妹妹开心.webp",angry:"立绘/长发妹妹生气.webp",sad:"立绘/长发妹难过.webp",surprise:"立绘/长发妹妹惊讶.webp",think:"立绘/红缎带长发少女 unerquicklich.webp",sweat:"立绘/长发妹妹无奈.webp"},
+      short:{happy:"立绘/欢笑的校园少女-4.webp",angry:"立绘/披散刘海的傲娇少女-2.webp",sad:"立绘/遮眼短发少女的忧郁肖像-3.webp",normal:"立绘/短发妹妹立绘.webp",surprise:"立绘/短发妹妹惊讶.webp",think:"立绘/短发妹妹思考.webp",sweat:"立绘/短发妹妹无奈.webp"},
+      kejie:{normal:"立绘/雪豹眼镜男孩贴纸肖像.webp",happy:"立绘/开心雪豹男孩头像.webp",angry:"立绘/愤怒雪豹眼镜少年贴纸.webp",surprise:"立绘/Gemini_Generated_Image_8dr4rr8dr4rr8dr4.webp",sad:"立绘/Gemini_Generated_Image_ax80fxax80fxax80.webp",smug:"立绘/雪豹得意 pose.webp",tease:"立绘/雪豹得意.webp",think:"立绘/雪豹思考.webp",sweat:"立绘/心虚雪豹.webp"}
     }
   };
   var base="图片/";
