@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f4f3">
+  <title>棋路</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f4c36'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%2315171a' stroke='%23e8dfd1' stroke-width='3'/%3E%3Ccircle cx='25' cy='24' r='5' fill='%23ffffff' fill-opacity='.22'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=20261228q">
+</head>
+<body>
+  <div class="title-screen" id="titleScreen" role="dialog" aria-modal="true" aria-label="游戏封面">
+    <div class="title-bg"></div>
+    <div class="title-scrim"></div>
+    <div class="title-content">
+      <div class="title-seal">棋路 · 2015–2021</div>
+      <h1 class="title-main">棋路</h1>
+      <div class="title-actions" id="titleActions"></div>
+      <div class="title-foot">架空平行世界 · 非恋爱向养成 · 含 AI 生成素材 · 请勿代入现实</div>
+    </div>
+  </div>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">棋</span><div><strong>棋路</strong><small>一段人生 · 一盘棋</small></div></div>
+      <div class="top-status"><span id="dateLabel"></span><b id="weekLabel"></b><span id="rankLabel"></span><span id="energyLabel"></span><span id="ratingLabel"></span><button class="text-button" type="button" data-open-guide>📖 指南</button><button class="text-button" type="button" id="bgmToggleBtn" aria-pressed="true">🎵 音乐</button><button class="text-button" type="button" id="sfxToggleBtn" aria-pressed="true">🔊 音效</button><button class="text-button" type="button" data-restart>回到开局</button></div>
+    </header>
+    <div class="desktop-layout"><section class="story-stage" id="storyStage" aria-live="polite"></section></div>
+    <nav class="bottom-nav" aria-label="应用 Dock">
+      <button class="nav-button" data-page="wechat"><span>💬</span>微信<i class="dock-unread" id="dockUnread"></i></button>
+      <button class="nav-button" data-page="moments"><span>⭕</span>朋友圈<i class="dock-unread" id="dockMomentsUnread"></i></button>
+      <button class="nav-button" data-page="news"><span>🔥</span>热搜新闻</button>
+      <button class="nav-button" data-page="fox"><span>⚫</span>星系围棋<i class="dock-unread" id="dockFoxUnread"></i></button>
+      <button class="nav-button" data-page="forum"><span>📋</span>围棋论坛</button>
+      <button class="nav-button" data-page="profile"><span>👤</span>职业档案</button>
+    </nav>
+  </main>
+  <div class="app-modal" id="appModal" aria-hidden="true"><section class="app-window" id="appWindow"><header class="app-window-head"><div><b id="appWindowTitle">微信</b><small id="appWindowSub"></small></div><button class="close-app" data-close-app aria-label="返回剧情">✕ <span>返回剧情</span></button></header><section class="phone-screen" id="phoneScreen" aria-live="polite"></section></section></div>
+  <div id="topToast" class="top-toast" aria-live="polite" aria-atomic="true"><b class="top-toast-title"></b><small class="top-toast-subtitle"></small></div>
+  <div class="modal-backdrop" id="renameModal" role="dialog" aria-modal="true" aria-labelledby="renameTitle">
+    <form class="modal-card" id="renameForm"><div class="modal-stamp">建档</div><h1 id="renameTitle">创建主角档案</h1><p>请设定主角的姓名、昵称、哥哥的围棋网名、出生日期与初始形象，确认后将正式开启职业棋路（创建后不可更改）。</p><div class="name-split-row"><div class="name-split-col surname-col"><label for="surnameInput">姓氏</label><input id="surnameInput" maxlength="2" value="林" autocomplete="off" placeholder="林" required></div><div class="name-split-col given-col"><label for="givenNameInput">名字</label><input id="givenNameInput" maxlength="10" value="橘" autocomplete="off" placeholder="橘" required></div></div><small class="name-split-hint">友情提示：哥哥将随主角姓氏同步调整。</small><label for="nicknameInput">主角昵称 / 小名（熟人日常称呼）</label><input id="nicknameInput" maxlength="8" value="小橘" autocomplete="off" placeholder="例如：小橘、橘子、晚晚"><label for="broHandleInput">哥哥的星系围棋网名</label><input id="broHandleInput" maxlength="10" value="骑士" autocomplete="off" placeholder="例如：骑士"><label>出生日期（2000–2003年 · 决定你的生日周与年龄）</label><div class="birth-picker"><select id="birthYear" aria-label="出生年份"><option value="2000">2000年</option><option value="2001">2001年</option><option value="2002">2002年</option><option value="2003" selected>2003年</option></select><select id="birthMonth" aria-label="出生月份"></select><select id="birthDay" aria-label="出生日期"></select></div><fieldset class="hair-picker"><legend>初始发型</legend><label><input type="radio" name="hairStyle" value="long" checked><span><img src="图片/立绘/红缎带长发少女 unerquicklich.png?v=20261228q" alt="长发预览">长发</span></label><label><input type="radio" name="hairStyle" value="short"><span><img src="图片/立绘/短发妹妹立绘.png?v=20261228q" alt="短发预览">短发</span></label></fieldset><button class="primary-button" type="submit">确认档案，开始棋路</button></form>
+  </div>
+  <div id="guideLayer"></div>
+  <input id="importFile" type="file" accept="application/json,.json" hidden>
+  <script src="data/npcs.js?v=20261228q"></script><script src="data/qilu_npcs.js?v=20261228q"></script><script src="data/dan_history.js?v=20261228q"></script><script src="data/tournaments_2015_2025.js?v=20261228q"></script><script src="data/events.js?v=20261228q"></script><script src="data/league_rosters.js?v=20261228q"></script><script src="data/tournament_formats.js?v=20261228q"></script><script src="data/opponents.js?v=20261228q"></script><script src="data/timeline.js?v=20261228q"></script><script src="data/history_2015_2020.js?v=20261228q"></script><script src="data/dialogues.js?v=20261228q"></script><script src="data/scripts.js?v=20261228q"></script><script src="data/social_packs.js?v=20261228q"></script><script src="data/wechat_pairs.js?v=20261228q"></script><script src="data/proactive_messages.js?v=20261228q"></script><script src="data/npc_nudges.js?v=20261228q"></script><script src="data/encounters_tiered.js?v=20261228q"></script><script src="data/intros.js?v=20261228q"></script><script src="data/week1_chain.js?v=20261228q"></script><script src="data/assets.js?v=20261228q"></script><script src="data/forum_packs.js?v=20261228q"></script><script src="data/forum_buckets.js?v=20261228q"></script><script src="data/world_champion_forum.js?v=20261228q"></script><script src="data/milestone_forum.js?v=20261228q"></script><script src="data/news_hotsearch.js?v=20261228q"></script>
+  <script src="data/interviews.js?v=20261228q"></script><script src="data/brother_derby.js?v=20261228q"></script><script src="data/annual_summary_texts.js?v=20261228q"></script><script src="data/moments.js?v=20261228q"></script><script src="data/seasonal_events.js?v=20261228q"></script><script src="data/training_room_events.js?v=20261228q"></script>
+  <script src="qilu-style.js?v=20261228q"></script><script src="qilu-affinity.js?v=20261228q"></script><script src="engine.js?v=20261228q"></script><script src="social.js?v=20261228r"></script><script src="forumEngine.js?v=20261228q"></script><script src="newsEngine.js?v=20261228q"></script><script src="data/brother_map_events.js?v=20261228q"></script><script src="data/fox_katago_games.js?v=20261228q"></script><script src="data/fox_katago_trees.js?v=20261228q"></script><script src="sfx.js?v=20261228q"></script><script src="foxBoard.js?v=20261228q"></script><script src="data/training_drills.js?v=20261228q"></script><script src="mapPlanner.js?v=20261228q"></script><script src="data/style_game.js?v=20261228q"></script><script src="dibuClassifier.js?v=20261228q"></script><script src="endingEngine.js?v=20261228q"></script><script src="app.js?v=20261228q"></script>
+</body>
+</html>

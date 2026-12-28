@@ -1,0 +1,7 @@
+# 排除未被引用的素材与本地临时文件（本地原文件保留）
+bgm/natsunokiri.mp3
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
