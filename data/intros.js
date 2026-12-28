@@ -343,7 +343,7 @@
       },
       {
         "speaker": "{{player}}",
-        "text": "谢谢范老师！"
+        "text": "谢谢齐老师！"
       },
       {
         "speaker": "旁白",
